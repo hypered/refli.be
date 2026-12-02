@@ -5,10 +5,10 @@
         "homepage": "https://hypered.design",
         "owner": "hypered",
         "repo": "design",
-        "rev": "68e0a747dea518111b49b74adfb281becdc679e8",
-        "sha256": "132nfxvqi8wszyv6bc3sqr5ysldiycx80a2igvh9rm8kic9i1ypb",
+        "rev": "df5330ffcea4efcef8fe5a5078e3f62a449db8a2",
+        "sha256": "16lb22z1xpay19sx3w2pbc82al3hpca1z744i4n0v5s78m8wisy5",
         "type": "tarball",
-        "url": "https://github.com/hypered/design/archive/68e0a747dea518111b49b74adfb281becdc679e8.tar.gz",
+        "url": "https://github.com/hypered/design/archive/df5330ffcea4efcef8fe5a5078e3f62a449db8a2.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "niv": {
