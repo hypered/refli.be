@@ -19,4 +19,6 @@ Allow: /nl/describe/gross/1800.00$
 Allow: /nl/describe/gross/3600.00$
 Disallow: /nl/describe/
 Disallow: /en/lex/
+Disallow: /fr/lex/search
+Disallow: /nl/lex/search
 Allow: /
